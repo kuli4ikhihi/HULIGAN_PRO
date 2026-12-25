@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-labelledby="title">
+<title id="title">HULIGAN_PRO · Мастерская Легенды</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#10151e"/><stop offset="1" stop-color="#241419"/></linearGradient>
+<linearGradient id="hot" x2="0" y2="1"><stop stop-color="#ffcf81"/><stop offset="1" stop-color="#ff452c"/></linearGradient>
+<pattern id="hatch" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16L16 0" stroke="#ff8664" opacity=".09"/></pattern>
+</defs>
+<rect width="1200" height="240" rx="16" fill="url(#bg)"/>
+<path d="M850 0H1200V240H690Z" fill="url(#hatch)"/>
+<g fill="none" stroke="#ed6542">
+<path d="M740 237L898 3M1140 4L1196 88M52 186H108" stroke-width="4"/>
+<circle cx="1014" cy="120" r="103" opacity=".45"/><circle cx="1014" cy="120" r="92" stroke-dasharray="2 10" stroke-width="6"/>
+</g>
+<g fill="url(#hot)">
+<path d="M930 104H1090V126H1069Q1026 144 1061 164H1072V177H972V164H985Q1010 142 984 129Q947 128 930 104Z"/>
+<path d="M984 95L970 62L999 84ZM1007 84L1019 37L1029 87ZM1042 88L1079 61L1055 95Z"/>
+</g>
+<text x="49" y="137" font-family="DejaVu Sans,Arial,sans-serif" font-weight="bold" font-size="89" letter-spacing="-4" fill="#faf5ea">HULIGAN<tspan fill="#ff774d">_PRO</tspan></text>
+<text x="128" y="194" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" letter-spacing="6" fill="#f3d2bd">МАСТЕРСКАЯ ЛЕГЕНДЫ</text>
+</svg>
