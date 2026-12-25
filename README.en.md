@@ -1,10 +1,10 @@
+[![HULIGAN_PRO · Pulse](assets/pulse-banner.png)](assets/pulse-avatar.png)
+
 # HULIGAN_PRO · A personal multimodal AI system
 
 [Русский](README.md) · **English** · [Development journal](https://t.me/legendlair) · [Project history](docs/history.md)
 
 I’m building Hooligan to make everyday life easier. I want to manage tasks, projects and tools through **one conversation** where I can give instructions, return to earlier decisions and see what needs my attention.
-
-![One chat connects the owner to Hooligan for everyday help, development and the Telegram Workshop.](assets/assistant-en.svg)
 
 > “I didn’t want to become a passenger in my own system.”  
 > [From my development journal](https://t.me/legendlair/68)
