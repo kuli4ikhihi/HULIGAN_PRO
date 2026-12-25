@@ -8,6 +8,8 @@ I wanted to check on my home computer from work without leaving Telegram. One bo
 
 I’m building HULIGAN_PRO on my home PC to experiment with local models, develop tools for coding tasks and run a Telegram publishing workflow. This repository is a public overview. The core code, configuration, models and operational logs stay private.
 
+![Posts go from sources through the Workshop and queue to Telegram. Missing clips go through manual upload and review.](assets/flow-en.svg)
+
 ## When a channel goes quiet
 
 One day I kept checking my phone. A post appeared, then nothing for hours. It turned out the sources had barely published anything. A failed video download can look exactly the same to a reader. As the operator, I want to tell the difference and pick up a stalled post where it stopped.
